@@ -66,4 +66,6 @@ It was tried on ten public starters and templates while it was made, to find out
 
 [whosees](https://github.com/waji200/whosees) shows who can read whose rows in Supabase. [unguarded](https://github.com/waji200/unguarded) finds server actions that anybody can call. [moveout](https://github.com/waji200/moveout) takes an app out of Lovable.
 
+Want someone to finish it for you? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242).
+
 MIT © Wajahat Baig
