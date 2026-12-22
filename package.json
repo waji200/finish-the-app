@@ -1,0 +1,53 @@
+{
+  "name": "finish-the-app",
+  "version": "0.1.0",
+  "description": "Lists what your AI-built app still only pretends to do: dead buttons, links to nowhere, fake data. With a skill that has your agent finish it.",
+  "type": "module",
+  "bin": {
+    "finish-the-app": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "vibe-coding",
+    "lovable",
+    "bolt",
+    "cursor",
+    "claude-code",
+    "agent-skills",
+    "nextjs",
+    "react",
+    "production",
+    "cli"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/finish-the-app.git"
+  },
+  "bugs": "https://github.com/waji200/finish-the-app/issues",
+  "homepage": "https://github.com/waji200/finish-the-app#readme",
+  "dependencies": {
+    "@babel/parser": "^7.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

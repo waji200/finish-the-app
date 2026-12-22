@@ -1,0 +1,11 @@
+{
+  "name": "finish-the-app",
+  "displayName": "Finish the app",
+  "version": "0.1.0",
+  "description": "Take an app that an AI builder started and finish it: dead buttons, links to nowhere, fake data, missing access rules, errors nobody sees, and the way to a real launch.",
+  "author": { "name": "waji200", "url": "https://github.com/waji200" },
+  "homepage": "https://github.com/waji200/finish-the-app",
+  "repository": "https://github.com/waji200/finish-the-app",
+  "license": "MIT",
+  "keywords": ["vibe-coding", "lovable", "bolt", "v0", "supabase", "nextjs", "production"]
+}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="857" height="874" viewBox="0 0 857 874" role="img" aria-label="paper-boat-shop">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#d7dce5;white-space:pre}.b{font-weight:700;fill:#fff}.d{fill:#8b93a5}.l{opacity:0;animation:i .25s ease-out forwards}@keyframes i{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}.k{animation:b 1s steps(1) 3}@keyframes b{50%{opacity:0}}.t{animation:w 1.60s steps(33) .3s both}@keyframes w{from{width:0}}@media(prefers-reduced-motion:reduce){.l,.t,.k{animation:none;opacity:1}}</style>
+<rect x=".5" y=".5" width="856" height="873" rx="12" fill="#11141b" stroke="#2a2f3a"/><path d="M.5 38.5h856" stroke="#232833"/>
+<circle cx="22" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="40" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="58" cy="20" r="5.5" fill="#3a404d"/>
+<text x="428.5" y="25" text-anchor="middle" class="d" style="font-size:12.5px">paper-boat-shop</text>
+<clipPath id="c"><rect class="t" x="40.86" y="50" width="282" height="22"/></clipPath>
+<text x="24" y="66" fill="#7ee2a8" style="fill:#7ee2a8">$</text><text x="40.86" y="66" class="b" clip-path="url(#c)" textLength="278.2">npx github:waji200/finish-the-app</text>
+<g class="l" style="animation-delay:2.25s">
+<text x="24.0" y="97" textLength="143.3" class="b" style="fill:#ff8a80">11 do nothing yet</text>
+</g>
+<g class="l" style="animation-delay:2.30s">
+<text x="40.9" y="139" textLength="193.9" class="b">Buttons that do nothing</text>
+</g>
+<g class="l" style="animation-delay:2.35s">
+<text x="57.7" y="160" textLength="455.2">&quot;Save for later&quot; has a click handler that does nothing</text>
+<text x="529.8" y="160" textLength="177.0" class="d">src/pages/Home.tsx:28</text>
+</g>
+<g class="l" style="animation-delay:2.40s">
+<text x="57.7" y="181" textLength="370.9">&quot;Gift cards&quot; only says that it&#x27;s coming soon</text>
+<text x="445.5" y="181" textLength="177.0" class="d">src/pages/Home.tsx:33</text>
+</g>
+<g class="l" style="animation-delay:2.45s">
+<text x="57.7" y="202" textLength="354.1">&quot;Load more&quot; does nothing when you click it</text>
+<text x="428.6" y="202" textLength="177.0" class="d">src/pages/Home.tsx:34</text>
+</g>
+<g class="l" style="animation-delay:2.50s">
+<text x="57.7" y="223" textLength="455.2" style="fill:#7ee2a8">Give it what it promises, or take it out until it can.</text>
+</g>
+<g class="l" style="animation-delay:2.55s">
+<text x="40.9" y="265" textLength="177.0" class="b">Forms that go nowhere</text>
+</g>
+<g class="l" style="animation-delay:2.60s">
+<text x="57.7" y="286" textLength="311.9">a form that throws away what you type</text>
+<text x="386.5" y="286" textLength="210.8" class="d">src/pages/Checkout.tsx:19</text>
+</g>
+<g class="l" style="animation-delay:2.65s">
+<text x="57.7" y="307" textLength="438.4" style="fill:#7ee2a8">Save what people type, and tell them that it worked.</text>
+</g>
+<g class="l" style="animation-delay:2.70s">
+<text x="40.9" y="349" textLength="261.3" class="b">Links to pages that don&#x27;t exist</text>
+</g>
+<g class="l" style="animation-delay:2.75s">
+<text x="57.7" y="370" textLength="261.3">#reviews is nowhere on the page</text>
+<text x="335.9" y="370" textLength="177.0" class="d">src/pages/Home.tsx:19</text>
+</g>
+<g class="l" style="animation-delay:2.80s">
+<text x="57.7" y="391" textLength="151.7">there is no /about</text>
+<text x="226.3" y="391" textLength="177.0" class="d">src/pages/Home.tsx:20</text>
+</g>
+<g class="l" style="animation-delay:2.85s">
+<text x="57.7" y="412" textLength="185.5">there is no /boats/...</text>
+<text x="260.0" y="412" textLength="177.0" class="d">src/pages/Home.tsx:29</text>
+</g>
+<g class="l" style="animation-delay:2.90s">
+<text x="57.7" y="433" textLength="193.9">a link that goes to &quot;#&quot;</text>
+<text x="268.5" y="433" textLength="177.0" class="d">src/pages/Home.tsx:36</text>
+</g>
+<g class="l" style="animation-delay:2.95s">
+<text x="57.7" y="454" textLength="303.5" style="fill:#7ee2a8">Make the page, or take the link out.</text>
+</g>
+<g class="l" style="animation-delay:3.00s">
+<text x="40.9" y="496" textLength="160.2" class="b">Waiting for nothing</text>
+</g>
+<g class="l" style="animation-delay:3.05s">
+<text x="57.7" y="517" textLength="295.1">waits 1.5 seconds and calls it done</text>
+<text x="369.6" y="517" textLength="202.3" class="d">src/pages/Checkout.tsx:8</text>
+</g>
+<g class="l" style="animation-delay:3.10s">
+<text x="57.7" y="538" textLength="607.0" style="fill:#7ee2a8">Put the real request where the wait is, with what to show when it fails.</text>
+</g>
+<g class="l" style="animation-delay:3.15s">
+<text x="40.9" y="580" textLength="101.2" class="b">Made-up data</text>
+</g>
+<g class="l" style="animation-delay:3.20s">
+<text x="57.7" y="601" textLength="236.0">mockBoats is made up, 3 rows</text>
+<text x="310.6" y="601" textLength="168.6" class="d">src/pages/Home.tsx:5</text>
+</g>
+<g class="l" style="animation-delay:3.25s">
+<text x="57.7" y="622" textLength="573.2" style="fill:#7ee2a8">Read it from the database, and design what an empty list looks like.</text>
+</g>
+<g class="l" style="animation-delay:3.30s">
+<text x="40.9" y="664" textLength="236.0" class="b">Notes that say it isn&#x27;t done</text>
+</g>
+<g class="l" style="animation-delay:3.35s">
+<text x="57.7" y="685" textLength="328.8">&quot;In a real app, this would call Stripe&quot;</text>
+<text x="403.3" y="685" textLength="202.3" class="d">src/pages/Checkout.tsx:7</text>
+</g>
+<g class="l" style="animation-delay:3.40s">
+<text x="57.7" y="706" textLength="311.9" style="fill:#7ee2a8">Do it, or write down why it can wait.</text>
+</g>
+<g class="l" style="animation-delay:3.45s">
+<text x="24.0" y="748" textLength="151.7" class="b" style="fill:#ffd479">7 go wrong quietly</text>
+</g>
+<g class="l" style="animation-delay:3.50s">
+<text x="40.9" y="790" textLength="193.9" class="b">Errors that nobody sees</text>
+</g>
+<g class="l" style="animation-delay:3.55s">
+<text x="57.7" y="811" textLength="404.6">when this fails, only the console hears about it</text>
+<text x="479.2" y="811" textLength="210.8" class="d">src/pages/Checkout.tsx:14</text>
+</g>
+<g class="l" style="animation-delay:3.60s">
+<text x="57.7" y="832" textLength="429.9" style="fill:#7ee2a8">Say what went wrong next to the thing they clicked.</text>
+</g>
+</svg>

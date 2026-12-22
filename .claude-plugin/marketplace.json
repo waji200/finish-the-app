@@ -1,0 +1,8 @@
+{
+  "name": "finish-the-app",
+  "description": "One plugin that finishes apps.",
+  "owner": { "name": "waji200", "url": "https://github.com/waji200" },
+  "plugins": [
+    { "name": "finish-the-app", "source": "./", "description": "Take an app that an AI builder started and finish it, one working thing at a time.", "category": "development" }
+  ]
+}
