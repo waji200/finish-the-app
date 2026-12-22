@@ -60,7 +60,7 @@ Tests, stories, seeds and `components/ui` are left alone. A button is left alone
 
 It reads code, so it finds what isn't there. It can't see whether what is there does the right thing. An empty list doesn't mean that you can launch. It means that it's time to use the app as somebody who has never seen it.
 
-It was tried on eleven public starters and templates while it was made, to find out where it was wrong. If it's wrong about yours, [open an issue](https://github.com/waji200/finish-the-app/issues) with the few lines it stumbled over.
+It was tried on ten public starters and templates while it was made, to find out where it was wrong. If it's wrong about yours, [open an issue](https://github.com/waji200/finish-the-app/issues) with the few lines it stumbled over.
 
 ## Goes well with
 
